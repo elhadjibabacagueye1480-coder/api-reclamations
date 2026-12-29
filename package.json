@@ -1,0 +1,22 @@
+{
+  "name": "api-reclamations",
+  "version": "1.0.0",
+  "main": "src/app.js",
+  "scripts": {
+    "db:init": "node scripts/init.js",
+    "start": "node src/app.js",
+    "dev": "node --watch src/app.js"
+  },
+  "engines": {
+    "node": ">=18.11"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "dotenv": "^16.4.5",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "multer": "^2.0.2",
+    "pg": "^8.13.0",
+    "swagger-ui-express": "^5.0.1"
+  }
+}
